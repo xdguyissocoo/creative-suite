@@ -1,4 +1,4 @@
-package com.antiadobe.app;
+package com.creativesuite.app;
 
 import android.os.Bundle;
 import android.widget.Toast;
@@ -9,7 +9,7 @@ import android.widget.SeekBar;
 import android.widget.TextView;
 import android.widget.ToggleButton;
 
-public class AntiAdobeActivity extends Activity {
+public class CreativeSuiteActivity extends Activity {
 
     private static final String LIB_NAME = "antiadobe_core";
 
@@ -98,7 +98,7 @@ public class AntiAdobeActivity extends Activity {
         });
 
         // Set up status
-        Toast.makeText(this, "AntiAdobe Creative Suite v1.1 - Video Editing", Toast.LENGTH_LONG).show();
+        Toast.makeText(this, "CreativeSuite Creative Suite v1.1 - Video Editing", Toast.LENGTH_LONG).show();
     }
 
     @Override

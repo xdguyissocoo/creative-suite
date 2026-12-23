@@ -1,4 +1,4 @@
-package com.antiadobe.app;
+package com.creativesuite.app;
 
 import android.os.Bundle;
 import android.widget.Toast;
@@ -9,6 +9,6 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        Toast.makeText(this, "AntiAdobe - use AntiAdobeActivity for main interface", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "CreativeSuite - use CreativeSuiteActivity for main interface", Toast.LENGTH_SHORT).show();
     }
 }
